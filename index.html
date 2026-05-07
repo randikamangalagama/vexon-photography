@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Vexon Photography | Cinematic Weddings</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+    <style>
+        /* Base Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background-color: #030303; /* Deep cinematic black */
+            color: #ffffff;
+            font-family: 'Montserrat', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Particle Animation Background */
+        #particles-js {
+            position: fixed;
+            width: 100vw;
+            height: 100vh;
+            background-color: #030303;
+            z-index: 1; /* Background layer */
+        }
+
+        /* Main Content Container */
+        .page-container {
+            position: relative;
+            z-index: 10; /* Foreground layer */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+            pointer-events: none; /* Allows touching the background */
+        }
+
+        /* Make links clickable despite pointer-events: none on parent */
+        .interactive-element {
+            pointer-events: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+        }
+
+        /* Fade-in Animation for Content */
+        .content-wrapper {
+            animation: fadeIn 2s ease-in-out;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            max-width: 380px;
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Profile/Logo Image */
+        .profile-pic {
+            width: 95px;
+            height: 95px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 2px solid rgba(212, 175, 55, 0.4); /* Gold Border */
+            box-shadow: 0 0 25px rgba(212, 175, 55, 0.15);
+        }
+
+        /* Luxury Typography */
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 500;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+            color: #ffffff;
+            text-align: center;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.8);
+        }
+
+        .subtitle {
+            font-size: 10px;
+            font-weight: 300;
+            letter-spacing: 5px;
+            color: #D4AF37; /* Champagne Gold color */
+            text-transform: uppercase;
+            margin-bottom: 45px;
+            text-align: center;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.8);
+        }
+
+        /* Elegant Glassmorphism Buttons */
+        .links-wrapper {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .link-btn {
+            width: 100%;
+            padding: 18px 20px;
+            background: rgba(15, 15, 15, 0.6); /* Dark Glass */
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 11px;
+            font-weight: 400;
+            letter-spacing: 2.5px;
+            text-align: center;
+            text-transform: uppercase;
+            border: 1px solid rgba(212, 175, 55, 0.2); /* Subtle gold edge */
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Touch & Hover Effects */
+        .link-btn:active {
+            background: rgba(212, 175, 55, 0.15);
+            border-color: #D4AF37;
+            color: #D4AF37;
+            transform: scale(0.98);
+        }
+
+        @media (hover: hover) {
+            .link-btn:hover {
+                background: rgba(212, 175, 55, 0.08);
+                border-color: #D4AF37;
+                color: #D4AF37;
+            }
+        }
+
+        /* Footer */
+        .footer-text {
+            margin-top: 50px;
+            font-size: 9px;
+            letter-spacing: 3px;
+            color: #666666;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="particles-js"></div>
+
+    <div class="page-container">
+        <div class="content-wrapper interactive-element">
+            <img src="your-logo.jpg" alt="Vexon Photography" class="profile-pic">
+            
+            <h1>Vexon Photography</h1>
+            <p class="subtitle">Cinematic Weddings & Portraits</p>
+
+            <div class="links-wrapper interactive-element">
+                <a href="https://wa.me/94740820668" class="link-btn" target="_blank">Contact on WhatsApp</a>
+                <a href="https://vexon-v1.web.app/" class="link-btn" target="_blank">View Portfolio</a>
+                <a href="https://www.facebook.com/share/1HVmVMTqAR/" class="link-btn" target="_blank">Facebook Page</a>
+                <a href="https://www.tiktok.com/@vexonphotography" class="link-btn" target="_blank">TikTok Updates</a>
+            </div>
+
+            <div class="footer-text interactive-element">
+                © Vexon Studios
+            </div>
+        </div>
+    </div>
+
+    <script>
+        particlesJS("particles-js", {
+            "particles": {
+                "number": {
+                    "value": 60, /* Mobile walata load wadi wenne nathi wenna gana adu karala thiyenne */
+                    "density": { "enable": true, "value_area": 800 }
+                },
+                "color": {
+                    "value": ["#D4AF37", "#ffffff"] /* Gold and White particles for wedding vibe */
+                },
+                "shape": {
+                    "type": "circle",
+                    "stroke": { "width": 0, "color": "#000000" }
+                },
+                "opacity": {
+                    "value": 0.6,
+                    "random": true,
+                    "anim": { "enable": true, "speed": 1, "opacity_min": 0.1, "sync": false }
+                },
+                "size": {
+                    "value": 3,
+                    "random": true,
+                    "anim": { "enable": true, "speed": 2, "size_min": 0.1, "sync": false }
+                },
+                "line_linked": {
+                    "enable": true,
+                    "distance": 150,
+                    "color": "#D4AF37", /* Gold connecting lines (makulu dal) */
+                    "opacity": 0.2, /* Very soft and subtle */
+                    "width": 1
+                },
+                "move": {
+                    "enable": true,
+                    "speed": 1.5, /* Slow and elegant floating */
+                    "direction": "none",
+                    "random": false,
+                    "straight": false,
+                    "out_mode": "out",
+                    "bounce": false,
+                    "attract": { "enable": false, "rotateX": 600, "rotateY": 1200 }
+                }
+            },
+            "interactivity": {
+                "detect_on": "canvas",
+                "events": {
+                    "onhover": { "enable": false }, /* Hover off for better mobile touch experience */
+                    "onclick": { "enable": true, "mode": "push" }, /* Touch karama thawa particles enawa */
+                    "resize": true
+                },
+                "modes": {
+                    "push": { "particles_nb": 3 }
+                }
+            },
+            "retina_detect": true
+        });
+    </script>
+</body>
+</html>
